@@ -1,0 +1,59 @@
+.card-container{
+
+  width: 15rem;
+  height: 15rem;
+  padding: 1rem;
+  border-left: 2px solid rgb(213, 209, 209);
+  color: white;
+    background-color: #3a3f44;;
+  list-style-type: none;
+  box-shadow: 0px 0px 0px 0.3px black;
+}
+.Title{
+  margin:.4rem 0rem;
+}
+.Delete{
+  display: inline-block;
+  padding: .5rem 1rem;
+  font-size: 16px;
+  font-weight: 600;
+  color: #e7e7e7;
+  background-color: transparent;
+  border: 2px solid #b91843;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  text-decoration: none;
+}
+
+.Delete:hover {
+  background-color: #b30030;
+  transform: scale(1.05);
+}
+.btn{
+  margin-top: 1rem;
+}
+.Edit{
+
+  display: inline-block;
+  padding: .5rem 1rem ;
+  font-size: 16px;
+  font-weight: 500;
+  color: #e7e7e7;
+  background-color: transparent;
+  border: 2px solid #007bff;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: .4rem
+  ;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.Edit:hover {
+  background-color: #007bff;
+  color: #fff;
+  transform: scale(1.03);
+}
+
+
